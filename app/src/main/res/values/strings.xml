@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">MyBrand</string>
+    <string name="student_id">Student ID</string>
+    <string name="password">Password</string>
+    <string name="password_hint">First 3 letters of surname + @ + last 4 digits of Student ID</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="login">Login</string>
+    <string name="invalid_login">Invalid Login Details</string>
+    
+    <!-- Profile Screen -->
+    <string name="full_name">Pusetso Borantisi</string>
+    <string name="professional_title">Junior Software Developer</string>
+    <string name="slogan">Code with purpose. Build with power. Ship with confidence.</string>
+    
+    <!-- About Me -->
+    <string name="about_me_title">About Me</string>
+    <string name="about_me_text">I am a passionate Junior Software Developer with a strong foundation in mobile and web application development. My journey in software development began with a curiosity to solve real-world problems through technology. I specialize in creating intuitive, user-friendly applications that make a difference. With expertise in TypeScript, JavaScript, Java, C++, C#, and the MERN stack, I am committed to continuous learning and staying updated with the latest industry trends. I believe in writing clean, maintainable code and delivering solutions that exceed expectations. My goal is to contribute to innovative projects that positively impact users\' lives while growing as a professional developer.</string>
+    
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skill_typescript">TypeScript</string>
+    <string name="skill_javascript">JavaScript</string>
+    <string name="skill_java">Java</string>
+    <string name="skill_cpp">C++</string>
+    <string name="skill_csharp">C#</string>
+    <string name="skill_mern">MERN Stack</string>
+    <string name="skill_mysql">MySQL</string>
+    <string name="skill_github">GitHub</string>
+    
+    <!-- Portfolio Projects -->
+    <string name="portfolio_title">Portfolio Projects</string>
+    <string name="project1_name">Sammy - Social Media AI Agent</string>
+    <string name="project1_desc">AI-powered social media agent deployed at sammy.africacodefoundry.com</string>
+    <string name="project1_tools">React, Node.js, AI/ML, ERP Integration</string>
+    <string name="project1_role">Project Manager</string>
+    
+    <string name="project2_name">Tic Tac Toe Game</string>
+    <string name="project2_desc">Interactive tic-tac-toe game with modern UI and game logic</string>
+    <string name="project2_tools">React, JavaScript, Vercel</string>
+    <string name="project2_role">Full Stack Developer</string>
+    
+    <string name="project3_name">Movie Finder</string>
+    <string name="project3_desc">Movie search and discovery app with real-time API integration</string>
+    <string name="project3_tools">React, REST API, Vercel</string>
+    <string name="project3_role">Frontend Developer</string>
+    
+    <string name="project4_name">GitHub Quiz App</string>
+    <string name="project4_desc">Interactive quiz application for testing coding knowledge</string>
+    <string name="project4_tools">React, JavaScript, GitHub API, Vercel</string>
+    <string name="project4_role">Full Stack Developer</string>
+    
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievement1">TypeScript Certification</string>
+    <string name="achievement1_year">2024</string>
+    <string name="achievement2">2023 Dean\'s Award</string>
+    <string name="achievement2_year">2023</string>
+    <string name="achievement3">Google Developer Member</string>
+    <string name="achievement3_year">2024</string>
+    <string name="achievement4">Clean Code Certification</string>
+    <string name="achievement4_year">2024</string>
+    
+    <!-- Contact -->
+    <string name="contact_title">Contact</string>
+    <string name="email">pusetro142@gmail.com</string>
+    <string name="phone">+266 59036416</string>
+    <string name="linkedin">linkedin.com/in/pusetso-borantisi</string>
+    <string name="github">github.com/pusetsoxvii</string>
+    <string name="contact_me">Contact Me</string>
+    <string name="logout">Logout</string>
+</resources>
